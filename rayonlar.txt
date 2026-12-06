@@ -1,0 +1,256 @@
+﻿ID	Ad
+123	1-ci mikrorayon q.
+5	20 Yanvar m.
+48	20-ci sahə q.
+8	28 May m.
+259	28 May q.
+73	2-ci Alatava q.
+124	2-ci mikrorayon q.
+125	3-cü mikrorayon q.
+126	4-cü mikrorayon q.
+127	5-ci mikrorayon q.
+128	6-cı mikrorayon q.
+129	7-ci mikrorayon q.
+279	8 Noyabr m.
+74	8-ci kilometr q.
+130	8-ci mikrorayon q.
+131	9-cu mikrorayon q.
+197	Abşeron r.
+373	Abşeron Ticarət Mərkəzi 
+246	Ağ şəhər 
+314	Ağ şəhər q.
+313	Albalılıq q.
+316	Aşağı Güzdək q.
+275	ASAN Xidmət №1 
+276	ASAN Xidmət №2 
+277	ASAN Xidmət №3 
+278	ASAN Xidmət №5 
+362	Atyalı q.
+266	Avtovağzal m.
+30	Axundov bağı 
+31	Ayna Sultanova heykəli 
+182	Azadlıq meydanı 
+6	Azadlıq Prospekti m.
+159	Azərbaycan Dillər Universiteti 
+139	Azərbaycan Dövlət Neft və Sənaye Universiteti 
+173	Azərbaycan kinoteatrı 
+162	Azərbaycan turizm institutu 
+174	Azneft meydanı 
+46	Badamdar q.
+256	Bahar q.
+166	Bakı Asiya Universiteti 
+164	Bakı Dövlət Universiteti 
+163	Bakı Musiqi Akademiyası 
+165	Bakı Slavyan Universiteti 
+69	Bakıxanov q.
+63	Bakmil m.
+243	Balaxanı q.
+156	Bayıl parkı 
+49	Bayıl q.
+168	Beşmərtəbə 
+47	Bibiheybət q.
+17	Biləcəri q.
+118	Bilgəh q.
+317	Binə atçılıq mərkəzi 
+79	Binə q.
+375	Binə Ticarət Mərkəzi 
+18	Binəqədi q.
+58	Binəqədi r.
+68	Böyükşor q.
+244	Bülbülə q.
+117	Buzovna q.
+180	Cavanşir körpüsü 
+415	Cəfər Cabbarlı m.
+258	Ceyranbatan q.
+65	Çiçək q.
+383	Circus Sea Breeze 
+318	Crescent Bay  
+153	Dağüstü parkı 
+255	Dədə Qorqud q.
+61	Dərnəgül m.
+263	Digah q.
+186	DİM 
+176	Dostluq kinoteatrı 
+146	Dövlət İdarəçilik Akademiyası 
+170	Dövlət Statistika Komitəsi 
+97	Dübəndi q.
+51	Əhmədli m.
+100	Əhmədli q.
+24	Ələt q.
+376	Elit Ticarət Mərkəzi 
+34	Elmlər Akademiyası m.
+72	Əmircan q.
+377	Eurohome Biləcəri Ticarət Mərkəzi 
+116	Fatmayı q.
+151	Fəvvarələr meydanı 
+150	Filarmoniya bağı 
+2	Gənclik m.
+194	Görədil q.
+363	Grand Hayat Residence 
+91	Günəşli q.
+252	Gürgən q.
+365	Güzdək q.
+171	Heydər Əliyev adına İdman Kompleksi 
+33	Həzi Aslanov m.
+99	Həzi Aslanov q.
+50	Hökməli q.
+93	Hövsan q.
+29	Hüseyn Cavid parkı 
+172	İçəri Şəhər 
+37	İçəri Şəhər m.
+144	İncəsənət və Mədəniyyət Un. 
+408	İnqilab Residence 
+7	İnşaatçılar m.
+143	İqtisad Universiteti 
+138	İzmir parkı 
+399	Javahir Residence 
+196	Keşlə bazarı 
+105	Keşlə q.
+25	Koala parkı 
+115	Köhnə Corat q.
+200	Köhnə Günəşli q.
+4	Koroğlu m.
+406	Kristal Abşeron Bayıl 
+403	Kristal Abşeron Əcəmi 
+405	Kristal Abşeron Qara Qarayev 
+409	Kristal Abşeron Yasamal 
+70	Kubinka q.
+120	Kürdəxanı q.
+378	Laçın Ticarət Mərkəzi 
+381	Landau Məktəbi (Sea Breeze) 
+20	Lökbatan q.
+19	M.Ə.Rəsulzadə q.
+27	M.Ə.Sabir parkı 
+137	M.Hüseynzadə parkı 
+198	Masazır q.
+81	Massiv A q.
+82	Massiv B q.
+85	Massiv D q.
+84	Massiv G q.
+83	Massiv V q.
+122	Maştağa q.
+112	Mehdiabad q.
+402	Melissa Azadlıq 
+364	Melissa Park 
+59	Memar Əcəmi m.
+141	Memarlıq və İnşaat Universiteti 
+265	Məmmədli q.
+109	Mərdəkan q.
+404	Merida Premium 
+157	Mərkəzi Nəbatat bağı 
+361	Mərkəzi Park 
+167	Mərkəzi Univermaq 
+374	Meyvəli Ticarət Mərkəzi 
+401	MIDA Hövsan 
+398	MIDA Hövsan 2 
+400	MIDA Yasamal 
+161	Milli Konservatoriya 
+132	Montin bazarı 
+98	Müşfiqabad q.
+119	Nardaran q.
+178	Neapol dairəsi 
+187	Neftçi bazası 
+53	Neftçilər m.
+1	Nəriman Nərimanov m.
+26	Nəriman Nərimanov parkı 
+32	Nərimanov heykəli 
+10	Nərimanov r.
+189	Nəsimi bazarı 
+60	Nəsimi m.
+190	Nəsimi r.
+175	Nizami kinoteatrı 
+35	Nizami m.
+11	Nizami r.
+113	Novxanı q.
+233	NZS q.
+411	Park Yasamal 2 
+133	Park Zorge 
+145	Pedaqoji Universiteti 
+249	Pirallahı r.
+241	Pirəkəşkül q.
+121	Pirşağı q.
+269	Port Baku 
+148	Prezident parkı 
+22	Puta q.
+95	Qala q.
+52	Qara Qarayev m.
+75	Qaraçuxur q.
+57	Qaradağ r.
+152	Qış parkı 
+257	Qızıldaş q.
+261	Qobu q.
+45	Qobustan q.
+384	Qurtuluş 93 YK 
+76	Ramana q.
+191	Respublika stadionu 
+160	Rəssamlıq Akademiyası 
+372	Riyad Ticarət Mərkəzi 
+407	Royal Residence 
+177	Rusiya səfirliyi 
+86	Sabunçu q.
+13	Sabunçu r.
+108	Şağan q.
+36	Şah İsmayıl Xətai m.
+154	Sahil bağı 
+38	Sahil m.
+21	Sahil q.
+111	Saray q.
+234	Savalan q.
+382	Sea Breeze Event Hall 
+380	Sea Breeze q.
+12	Səbail r.
+367	Sədərək "Elit" 
+368	Sədərək şirniyyat bazarı 
+369	Sədərək tekstil bazarı 
+370	Sədərək təsərrüfat bazarı 
+371	Sədərək Ticarət Mərkəzi 
+366	Sədərək xalça bazarı 
+185	Şəfa stadionu 
+184	Şəhidlər xiyabanı 
+147	Şəlalə parkı 
+28	Səməd Vurğun parkı 
+23	Səngəçal q.
+264	Şərq bazarı 
+80	Şərq q.
+134	Sevil Qazıyeva parkı 
+107	Şimal DRES q.
+183	Sirk 
+260	Şıxov q.
+169	Sovetski 
+181	Space TV 
+71	Şubanı q.
+64	Sulutəpə q.
+87	Suraxanı q.
+14	Suraxanı r.
+110	Şüvəlan q.
+192	Təhsil Nazirliyi 
+140	Texniki Universiteti 
+142	Tibb Universiteti 
+94	Türkan q.
+179	Ukrayna dairəsi 
+3	Ulduz m.
+193	Xalça Muzeyi 
+54	Xalqlar Dostluğu m.
+155	Xaqani bağı 
+379	Xaqani Ticarət Mərkəzi 
+16	Xətai r.
+15	Xəzər r.
+315	Xocəsən m.
+9	Xocəsən q.
+104	Xutor q.
+188	Yasamal bazarı 
+103	Yasamal q.
+56	Yasamal r.
+242	Yeni Balaxanı q.
+114	Yeni Corat q.
+92	Yeni Günəşli q.
+77	Yeni Ramana q.
+88	Yeni Suraxanı q.
+102	Yeni Yasamal q.
+135	Zabitlər parkı 
+78	Zabrat q.
+158	Zərifə Əliyeva adına park 
+89	Zığ q.
+96	Zirə q.
+136	Zoopark 
+106	Zuğulba q.

@@ -1,0 +1,39 @@
+name: bina.az yeni elanlar
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'   # hər 5 dəqiqədən bir (GitHub bəzən bir neçə dəqiqə gecikdirir)
+  workflow_dispatch:          # Actions səhifəsindən əllə işə salmaq üçün
+
+permissions:
+  contents: write             # görülmüş elanları (seen.json) repoya yazmaq üçün
+
+concurrency:
+  group: bina-bot
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Yeni elanları yoxla
+        shell: pwsh
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: ./bina-bot.ps1 -Once
+
+      - name: Görülmüş elanları yadda saxla
+        if: always()                # yoxlama qismən alınmasa da, göndərilənləri yadda saxla
+        run: |
+          git config user.name  "bina-bot"
+          git config user.email "bina-bot@users.noreply.github.com"
+          git add seen.json
+          if ! git diff --cached --quiet; then
+            git commit -m "seen.json yeniləndi"
+            git pull --rebase        # siz arada config.json-u GitHub-da dəyişmisinizsə
+            git push
+          fi

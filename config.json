@@ -1,0 +1,20 @@
+{
+  "telegram_token": "GitHub Secrets / secrets.local.json",
+  "telegram_chat_id": "GitHub Secrets / secrets.local.json",
+  "check_interval_minutes": 3,
+  "items_per_check": 30,
+  "searches": [
+    {
+      "name": "İpoteka: Əhmədli / Xalqlar / Həzi Aslanov, 2-3 otaq, 195k-a qədər",
+      "filter": {
+        "cityId": "1",
+        "categoryId": "1",
+        "leased": false,
+        "roomIds": ["2", "3"],
+        "priceTo": 195000,
+        "locationIds": ["51", "100", "54", "33", "99"],
+        "hasMortgage": true
+      }
+    }
+  ]
+}

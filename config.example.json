@@ -1,0 +1,33 @@
+{
+  "telegram_token": "BURAYA_BOTFATHER_TOKENI",
+  "telegram_chat_id": "BURAYA_CHAT_ID",
+  "check_interval_minutes": 3,
+  "items_per_check": 30,
+  "searches": [
+    {
+      "name": "28 May, 2 otaq, 200k-a qədər",
+      "filter": {
+        "cityId": "1",
+        "categoryId": "1",
+        "leased": false,
+        "roomIds": ["2"],
+        "priceTo": 200000,
+        "areaFrom": 50,
+        "locationIds": ["8"],
+        "hasRepair": true
+      }
+    },
+    {
+      "name": "Kirayə, 1-2 otaq, 800 AZN-ə qədər",
+      "exclude_daily_rent": true,
+      "owner_only": false,
+      "filter": {
+        "cityId": "1",
+        "categoryId": "1",
+        "leased": true,
+        "roomIds": ["1", "2"],
+        "priceTo": 800
+      }
+    }
+  ]
+}
